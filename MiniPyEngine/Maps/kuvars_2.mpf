@@ -1,0 +1,322 @@
+# Kuvars - Chapter 2
+title: title2
+objective: obj_card
+spawn: 0,0,2,0
+sky: 0.03,0.04,0.03
+fog: 18,55
+ambient: 0.36
+sun: 0.14
+
+# floors and ceilings
+object: Floor, 0,0,-1, 0,0,0, 10,1,10, @concrete, tile=3
+object: Floor, 0,4.5,-1, 0,0,0, 10,1,10, @metal, tile=3
+object: Floor, 0,0,-13, 0,0,0, 4,1,14, @concrete, tile=3
+object: Floor, 0,4.5,-13, 0,0,0, 4,1,14, @metal, tile=3
+object: Floor, 0,0,-27, 0,0,0, 24,1,14, @concrete, tile=3
+object: Floor, 0,4.5,-27, 0,0,0, 24,1,14, @metal, tile=3
+object: Floor, -17,0,-27, 0,0,0, 10,1,10, @concrete, tile=3
+object: Floor, -17,4.5,-27, 0,0,0, 10,1,10, @metal, tile=3
+object: Floor, 0,0,-44, 0,0,0, 12,1,20, @concrete, tile=3
+object: Floor, 0,4.5,-44, 0,0,0, 12,1,20, @metal, tile=3
+object: Floor, 0,0,-61, 0,0,0, 16,1,14, @concrete, tile=3
+object: Floor, 0,4.5,-61, 0,0,0, 16,1,14, @metal, tile=3
+
+# start
+object: Block, 0,2,4, 0,0,0, 10,4,0.5, @brick
+object: Block, -5,2,-1, 0,0,0, 0.5,4,10, @brick
+object: Block, 5,2,-1, 0,0,0, 0.5,4,10, @brick
+object: Block, -3.25,2,-6, 0,0,0, 3.5,4,0.5, @brick
+object: Block, 0,3.5,-6, 0,0,0, 3,1,0.5, @brick
+object: Block, 3.25,2,-6, 0,0,0, 3.5,4,0.5, @brick
+object: Weapon, 0,0,-1, 0,0,0, 1,1,1, name=pistol
+object: Ammo, -3,0,1, 0,0,0, 1,1,1, type=pistol
+object: Health, 3,0,1, 0,0,0, 1,1,1
+light: 0,3.5,-1, 1,0.95,0.85, 11
+
+# pipe corridor
+object: Block, -2,2,-13, 0,0,0, 0.5,4,14, @rust
+object: Block, 2,2,-16.1, 0,0,0, 0.5,4,7.8, @rust
+object: Block, 2,3.5,-11, 0,0,0, 0.5,1,2.4, @rust
+object: Block, 2,2,-7.9, 0,0,0, 0.5,4,3.8, @rust
+object: Block, -1.6,3.4,-9, 0,0,0, 0.5,0.5,6, @metal
+object: Block, -1.6,3.4,-15, 0,0,0, 0.5,0.5,6, @metal
+object: Infected, 0,0,-13, 0,0,0, 1,1,1
+object: Infected, 0.8,0,-18, 0,0,0, 1,1,1
+object: Ammo, 1.3,0,-10, 0,0,0, 1,1,1, type=pistol
+light: 0,3.4,-13, 1,0.6,0.3, 11
+
+# pump hall
+object: Block, -7,2,-20, 0,0,0, 10,4,0.5, @concrete
+object: Block, 0,3.5,-20, 0,0,0, 4,1,0.5, @concrete
+object: Block, 7,2,-20, 0,0,0, 10,4,0.5, @concrete
+object: Block, -6.75,2,-34, 0,0,0, 10.5,4,0.5, @concrete
+object: Block, 0,3.5,-34, 0,0,0, 3,1,0.5, @concrete
+object: Block, 6.75,2,-34, 0,0,0, 10.5,4,0.5, @concrete
+object: Block, 12,2,-27, 0,0,0, 0.5,4,14, @concrete
+object: Block, -12,2,-31.25, 0,0,0, 0.5,4,5.5, @concrete
+object: Block, -12,3.5,-27, 0,0,0, 0.5,1,3, @concrete
+object: Block, -12,2,-22.75, 0,0,0, 0.5,4,5.5, @concrete
+object: Door, 0,1.5,-34, 0,0,0, 3,3,0.4, key=blue
+object: Door, -12,1.5,-27, 0,0,0, 0.4,3,3
+object: Block, -6,1.2,-27, 0,0,0, 2.4,2.4,2.4, @rust
+object: Block, 6,1.2,-27, 0,0,0, 2.4,2.4,2.4, @rust
+object: Barrel, 3,0,-30, 0,0,0, 1,1,1
+object: Barrel, 4,0,-30.5, 0,0,0, 1,1,1
+object: Barrel, -8,0,-22, 0,0,0, 1,1,1
+object: Infected, 5,0,-31, 0,0,0, 1,1,1
+object: Infected, -3,0,-31, 0,0,0, 1,1,1, drop=pistol
+object: Crawler, 9,0,-23, 0,0,0, 1,1,1
+object: Crawler, -9,0,-32, 0,0,0, 1,1,1
+object: Weapon, 10,0,-32, 0,0,0, 1,1,1, name=shotgun
+object: Ammo, 10.5,0,-22, 0,0,0, 1,1,1, type=shell
+object: Crate, 10.8,0,-28, 0,0,0, 0.5,0.5,0.5, hp=30, drop=shell
+light: -6,3.5,-23, 1,0.95,0.85, 11
+light: 6,3.5,-31, 0.6,0.9,1, 11
+
+# security office with the keycard
+object: Block, -17,2,-22, 0,0,0, 10,4,0.5, @metal
+object: Block, -17,2,-32, 0,0,0, 10,4,0.5, @metal
+object: Block, -22,2,-27, 0,0,0, 0.5,4,10, @metal
+object: Turret, -20.5,0,-27, 0,90,0, 1,1,1
+object: Block, -16,0.7,-25.5, 0,0,0, 1,1.4,2.5, @metal
+object: Block, -18,0.5,-30, 0,0,0, 3,1,1.2, @metal
+object: Block, -18,1.05,-30, 0,0,0, 1.4,0.1,0.8, @screen
+object: Keycard, -21,0,-31, 0,0,0, 1,1,1, color=blue
+object: Armor, -21,0,-23, 0,0,0, 1,1,1
+object: Ammo, -13,0,-31, 0,0,0, 1,1,1, type=shell
+object: Trigger, -20,1,-29, 0,0,0, 5,2,6, objective=obj_lift
+light: -17,3.5,-27, 0.5,0.7,1, 11
+
+# coolant leak
+object: Block, -6,2,-44, 0,0,0, 0.5,4,20, @concrete
+object: Block, 6,2,-44, 0,0,0, 0.5,4,20, @concrete
+object: Block, -4.75,2,-54, 0,0,0, 6.5,4,0.5, @concrete
+object: Block, 0,3.5,-54, 0,0,0, 3,1,0.5, @concrete
+object: Block, 4.75,2,-54, 0,0,0, 6.5,4,0.5, @concrete
+object: Hazard, 0,0.1,-44, 0,0,0, 11.5,0.2,12, dps=24
+object: Crate, 0,0,-39, 0,0,0, 0.45,0.45,0.45
+object: Crate, 1.3,0,-41.2, 0,0,0, 0.45,0.45,0.45
+object: Crate, 0,0,-43.4, 0,0,0, 0.45,0.45,0.45
+object: Crate, -1.3,0,-45.6, 0,0,0, 0.45,0.45,0.45
+object: Crate, 0,0,-47.8, 0,0,0, 0.45,0.45,0.45
+object: Crate, 0,0,-49.6, 0,0,0, 0.45,0.45,0.45
+object: Trigger, 0,1,-35.5, 0,0,0, 11,2,1.5, msg=toxic
+light: 0,3,-44, 0.4,1,0.3, 13
+
+# lift hall
+object: Block, 0,2,-68, 0,0,0, 16,4,0.5, @metal
+object: Block, -8,2,-61, 0,0,0, 0.5,4,14, @metal
+object: Block, 8,2,-61, 0,0,0, 0.5,4,14, @metal
+object: Door, 0,1.5,-54, 0,0,0, 3,3,0.4
+object: Infected, -4,0,-60, 0,0,0, 1,1,1, drop=health
+object: Infected, 4,0,-62, 0,0,0, 1,1,1, drop=shell
+object: Turret, 6.5,0,-66.5, 0,0,0, 1,1,1
+object: Block, 3,0.8,-58, 0,0,0, 2,1.6,1, @hazard
+object: Crate, -7,0,-66, 0,0,0, 0.6,0.6,0.6, hp=30, drop=armor
+object: Trigger, -7,1,-64, 0,0,0, 2,2,2, msg=secret
+object: Ammo, -7,0,-63, 0,0,0, 1,1,1, type=shell
+object: Health, -6,0,-55.5, 0,0,0, 1,1,1
+object: Exit, 0,1.2,-65.5, 0,0,0, 3,2.4,3, next=Maps/kuvars_3.mpf
+light: 0,3.5,-59, 1,0.95,0.85, 11
+light: 0,3.5,-65, 0.4,1,0.6, 11
+
+# detail: start room
+object: Block, -4.7,1.1,-1, 0,0,0, 0.08,0.14,9.4, @hazard
+object: Block, 4.7,1.1,-1, 0,0,0, 0.08,0.14,9.4, @hazard
+object: Block, -4.3,0.4,-3, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, -4.3,1.2,-3, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, -4.3,2,-3, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, -4.3,1.1,-4.15, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, -4.3,1.1,-1.85, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, -4.3,0.62,-3.6, 0,0,0, 0.49,0.34,0.5, @rust
+object: Block, -4.3,1.42,-3.05, 0,0,0, 0.49,0.34,0.5, @lab
+object: Block, -4.3,2.22,-2.5, 0,0,0, 0.49,0.34,0.5, @concrete
+object: Block, 3.6,0.8,-4.8, 0,0,0, 1.8,0.1,0.9, @metal
+object: Block, 2.8,0.38,-4.8, 0,0,0, 0.1,0.76,0.8, @metal
+object: Block, 4.4,0.38,-4.8, 0,0,0, 0.1,0.76,0.8, @metal
+object: Block, 3.6,1.15,-5.1, 0,0,0, 0.7,0.45,0.08, @screen
+object: Block, 3.6,0.9,-5.1, 0,0,0, 0.12,0.1,0.12, @metal
+object: Block, 3.6,0.87,-4.7, 0,0,0, 0.6,0.04,0.25, @concrete
+object: Block, -2.5,1,3.4, 0,0,0, 1.6,2,0.6, @rust
+object: Block, -2.5,3.95,-1, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, 2.5,1,3.4, 0,0,0, 1.6,2,0.6, @rust
+object: Block, 2.5,3.95,-1, 0,0,0, 1.4,0.08,0.35, @white
+
+# detail: pipe corridor
+object: Block, -1.3,3.6,-13, 0,0,0, 0.22,0.22,13.2, @rust
+object: Block, -1.3,3.25,-13, 0,0,0, 0.12,0.12,13.2, @metal
+object: Block, -1.3,3.6,-18.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -1.3,3.6,-15.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -1.3,3.6,-12.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -1.3,3.6,-9.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -1.3,3.6,-6.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 0.9,3.75,-13, 0,0,0, 0.22,0.22,13.2, @metal
+object: Block, 0.9,3.4,-13, 0,0,0, 0.12,0.12,13.2, @metal
+object: Block, 0.9,3.75,-18.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 0.9,3.75,-15.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 0.9,3.75,-12.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 0.9,3.75,-9.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 0.9,3.75,-6.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -1.68,1.4,-7.5, 0,0,0, 0.1,0.8,0.6, @screen
+object: Block, -1.6,2.4,-7.5, 0,0,0, 0.2,1.6,0.2, @rust
+object: Block, -1.68,1.4,-13.5, 0,0,0, 0.1,0.8,0.6, @screen
+object: Block, -1.6,2.4,-13.5, 0,0,0, 0.2,1.6,0.2, @rust
+object: Block, -1.68,1.4,-18.5, 0,0,0, 0.1,0.8,0.6, @screen
+object: Block, -1.6,2.4,-18.5, 0,0,0, 0.2,1.6,0.2, @rust
+
+# detail: generator room
+object: Floor, 6,0,-11, 0,0,0, 8,1,10, @metal, tile=3
+object: Floor, 6,4.5,-11, 0,0,0, 8,1,10, @concrete, tile=3
+object: Block, 7.5,2,-6, 0,0,0, 5,4,0.5, @rust
+object: Block, 6,2,-16, 0,0,0, 8,4,0.5, @rust
+object: Block, 10,2,-11, 0,0,0, 0.5,4,10, @rust
+object: Door, 2,1.5,-11, 0,0,0, 0.4,3,2.4
+object: Block, 7,0.9,-8, 0,0,0, 3,1.8,1.8, @rust
+object: Block, 7,1.95,-8, 0,0,0, 2.4,0.3,1.3, @metal
+object: Block, 7,3,-8, 0,0,0, 0.4,2,0.4, @metal
+object: Block, 5.45,1.2,-8, 0,0,0, 0.1,0.7,1, @screen
+object: Block, 7,0.1,-8, 0,0,0, 3.4,0.2,2.2, @hazard
+object: Block, 7,0.9,-14, 0,0,0, 3,1.8,1.8, @rust
+object: Block, 7,1.95,-14, 0,0,0, 2.4,0.3,1.3, @metal
+object: Block, 7,3,-14, 0,0,0, 0.4,2,0.4, @metal
+object: Block, 5.45,1.2,-14, 0,0,0, 0.1,0.7,1, @screen
+object: Block, 7,0.1,-14, 0,0,0, 3.4,0.2,2.2, @hazard
+object: Block, 9,0.5,-11, 0,0,0, 1.2,1,0.7, @metal
+object: Block, 9,1.2,-11.15, 0,0,0, 1.02,0.45,0.1, @screen
+object: Block, 9,1.03,-10.75, 0,0,0, 0.84,0.06,0.15, @hazard
+object: Ammo, 9,0,-7, 0,0,0, 1,1,1, type=pistol
+object: Health, 9,0,-15, 0,0,0, 1,1,1
+object: Infected, 5,0,-11, 0,0,0, 1,1,1
+light: 6,3.3,-11, 1,0.7,0.3, 9
+object: Block, 5,3.95,-11, 0,0,0, 1.4,0.08,0.35, @white
+
+# detail: pump hall
+object: Block, 0,3.85,-23, 0,0,0, 23.5,0.25,0.3, @metal
+object: Block, 0,3.85,-27, 0,0,0, 23.5,0.25,0.3, @metal
+object: Block, 0,3.85,-31, 0,0,0, 23.5,0.25,0.3, @metal
+object: Block, -11.7,0.2,-27, 0,0,0, 0.08,0.14,13.4, @rust
+object: Block, 11.7,0.2,-27, 0,0,0, 0.08,0.14,13.4, @rust
+object: Block, -9,1.2,-33.3, 0,0,0, 1.6,2.4,0.8, @metal
+object: Block, -9,2.7,-33.3, 0,0,0, 0.3,1,0.3, @rust
+object: Block, -9,1.6,-32.86, 0,0,0, 0.5,0.5,0.1, @screen
+object: Block, -4,1.2,-33.3, 0,0,0, 1.6,2.4,0.8, @metal
+object: Block, -4,2.7,-33.3, 0,0,0, 0.3,1,0.3, @rust
+object: Block, -4,1.6,-32.86, 0,0,0, 0.5,0.5,0.1, @screen
+object: Block, 4,1.2,-33.3, 0,0,0, 1.6,2.4,0.8, @metal
+object: Block, 4,2.7,-33.3, 0,0,0, 0.3,1,0.3, @rust
+object: Block, 4,1.6,-32.86, 0,0,0, 0.5,0.5,0.1, @screen
+object: Block, 9,1.2,-33.3, 0,0,0, 1.6,2.4,0.8, @metal
+object: Block, 9,2.7,-33.3, 0,0,0, 0.3,1,0.3, @rust
+object: Block, 9,1.6,-32.86, 0,0,0, 0.5,0.5,0.1, @screen
+object: Block, -8,0.9,-20.6, 0,0,0, 3,0.15,0.4, @rust
+object: Block, -8,2.2,-20.6, 0,0,0, 3,0.15,0.4, @rust
+object: Block, 8,0.9,-20.6, 0,0,0, 3,0.15,0.4, @rust
+object: Block, 8,2.2,-20.6, 0,0,0, 3,0.15,0.4, @rust
+object: Block, -11.6,2.8,-23, 0,0,0, 0.22,0.22,4, @rust
+object: Block, -11.6,2.45,-23, 0,0,0, 0.12,0.12,4, @metal
+object: Block, -11.6,2.8,-24, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 11.6,2.8,-23, 0,0,0, 0.22,0.22,4, @rust
+object: Block, 11.6,2.45,-23, 0,0,0, 0.12,0.12,4, @metal
+object: Block, 11.6,2.8,-24, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -6,2.55,-27, 0,0,0, 2.6,0.25,2.6, @hazard
+object: Block, -6,3.95,-23, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, -6,3.95,-31, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, 6,2.55,-27, 0,0,0, 2.6,0.25,2.6, @hazard
+object: Block, 6,3.95,-23, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, 6,3.95,-31, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, -2,0.015,-25, 0,0,0, 1.6,0.03,1.2, @screen
+object: Block, 2,0.015,-29, 0,0,0, 1.6,0.03,1.2, @screen
+object: Block, 7,0.015,-23, 0,0,0, 1.6,0.03,1.2, @screen
+
+# detail: security office
+object: Block, -19.5,1.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -17.5,1.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -15.5,1.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -19.5,2.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -17.5,2.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -15.5,2.5,-31.68, 0,0,0, 1.6,0.8,0.1, @screen
+object: Block, -13,0.4,-23.2, 0,0,0, 0.7,0.08,1.6, @metal
+object: Block, -13,1.2,-23.2, 0,0,0, 0.7,0.08,1.6, @metal
+object: Block, -13,2,-23.2, 0,0,0, 0.7,0.08,1.6, @metal
+object: Block, -13,1.1,-23.95, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, -13,1.1,-22.45, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, -13,0.62,-23.8, 0,0,0, 0.49,0.34,0.5, @rust
+object: Block, -13,1.42,-23.25, 0,0,0, 0.49,0.34,0.5, @lab
+object: Block, -13,2.22,-22.7, 0,0,0, 0.49,0.34,0.5, @concrete
+object: Block, -15,3.95,-27, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, -20,3.95,-27, 0,0,0, 1.4,0.08,0.35, @white
+
+# detail: coolant tunnel
+object: Block, -5.5,2,-36, 0,0,0, 0.5,4,0.5, @metal
+object: Block, -5.5,1.2,-36, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 5.5,2,-36, 0,0,0, 0.5,4,0.5, @metal
+object: Block, 5.5,1.2,-36, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 0,3.85,-36, 0,0,0, 11.5,0.25,0.3, @metal
+object: Block, -5.5,2,-41, 0,0,0, 0.5,4,0.5, @metal
+object: Block, -5.5,1.2,-41, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 5.5,2,-41, 0,0,0, 0.5,4,0.5, @metal
+object: Block, 5.5,1.2,-41, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 0,3.85,-41, 0,0,0, 11.5,0.25,0.3, @metal
+object: Block, -5.5,2,-46, 0,0,0, 0.5,4,0.5, @metal
+object: Block, -5.5,1.2,-46, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 5.5,2,-46, 0,0,0, 0.5,4,0.5, @metal
+object: Block, 5.5,1.2,-46, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 0,3.85,-46, 0,0,0, 11.5,0.25,0.3, @metal
+object: Block, -5.5,2,-52, 0,0,0, 0.5,4,0.5, @metal
+object: Block, -5.5,1.2,-52, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 5.5,2,-52, 0,0,0, 0.5,4,0.5, @metal
+object: Block, 5.5,1.2,-52, 0,0,0, 0.7,0.3,0.7, @hazard
+object: Block, 0,3.85,-52, 0,0,0, 11.5,0.25,0.3, @metal
+object: Block, -4.8,3.3,-44, 0,0,0, 0.22,0.22,19.2, @metal
+object: Block, -4.8,2.95,-44, 0,0,0, 0.12,0.12,19.2, @metal
+object: Block, -4.8,3.3,-52.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-49.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-46.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-43.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-40.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-37.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -4.8,3.3,-34.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-44, 0,0,0, 0.22,0.22,19.2, @rust
+object: Block, 4.8,2.95,-44, 0,0,0, 0.12,0.12,19.2, @metal
+object: Block, 4.8,3.3,-52.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-49.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-46.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-43.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-40.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-37.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, 4.8,3.3,-34.6, 0,0,0, 0.34,0.34,0.18, @metal
+object: Block, -5.6,0.8,-40, 0,0,0, 0.4,1.2,1.2, @rust
+light: 3,3,-40, 0.4,1,0.3, 7
+object: Block, -5.6,0.8,-48, 0,0,0, 0.4,1.2,1.2, @rust
+light: 3,3,-48, 0.4,1,0.3, 7
+object: Block, 0,0.02,-37, 0,0,0, 10,0.04,0.4, @hazard
+object: Block, 0,0.02,-51, 0,0,0, 10,0.04,0.4, @hazard
+
+# detail: lift hall
+object: Block, -7.7,1.1,-61, 0,0,0, 0.08,0.14,13.4, @hazard
+object: Block, 7.7,1.1,-61, 0,0,0, 0.08,0.14,13.4, @hazard
+object: Block, 0,3.85,-58, 0,0,0, 15.5,0.25,0.3, @metal
+object: Block, 0,3.85,-63, 0,0,0, 15.5,0.25,0.3, @metal
+object: Block, -2.4,2,-63.8, 0,0,0, 0.3,4,0.3, @hazard
+object: Block, -2.4,2,-67.2, 0,0,0, 0.3,4,0.3, @hazard
+object: Block, 2.4,2,-63.8, 0,0,0, 0.3,4,0.3, @hazard
+object: Block, 2.4,2,-67.2, 0,0,0, 0.3,4,0.3, @hazard
+object: Block, -6.2,0.8,-57.5, 0,0,0, 1.8,0.1,0.9, @metal
+object: Block, -7,0.38,-57.5, 0,0,0, 0.1,0.76,0.8, @metal
+object: Block, -5.4,0.38,-57.5, 0,0,0, 0.1,0.76,0.8, @metal
+object: Block, -6.2,1.15,-57.8, 0,0,0, 0.7,0.45,0.08, @screen
+object: Block, -6.2,0.9,-57.8, 0,0,0, 0.12,0.1,0.12, @metal
+object: Block, -6.2,0.87,-57.4, 0,0,0, 0.6,0.04,0.25, @concrete
+object: Block, 7.4,0.4,-57, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, 7.4,1.2,-57, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, 7.4,2,-57, 0,0,0, 0.7,0.08,2.4, @metal
+object: Block, 7.4,1.1,-58.15, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, 7.4,1.1,-55.85, 0,0,0, 0.7,2.2,0.08, @metal
+object: Block, 7.4,0.62,-57.6, 0,0,0, 0.49,0.34,0.5, @rust
+object: Block, 7.4,1.42,-57.05, 0,0,0, 0.49,0.34,0.5, @lab
+object: Block, 7.4,2.22,-56.5, 0,0,0, 0.49,0.34,0.5, @concrete
+object: Block, 4,0.5,-67.3, 0,0,0, 2,1,0.7, @metal
+object: Block, 4,1.2,-67.45, 0,0,0, 1.7,0.45,0.1, @screen
+object: Block, 4,1.03,-67.05, 0,0,0, 1.4,0.06,0.15, @hazard
+object: Block, -4,3.95,-61, 0,0,0, 1.4,0.08,0.35, @white
+object: Block, 4,3.95,-61, 0,0,0, 1.4,0.08,0.35, @white
