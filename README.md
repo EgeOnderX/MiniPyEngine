@@ -1,4 +1,4 @@
-# MiniPyEngine v2.1.0
+# MiniPyEngine v2.1.0-S
 
 > Licensed under the **Apache License 2.0** by **Ege Önder**.
 > **AI & Development Note:** The engine code was written by a human with AI assistance, using AI in a measured/controlled way rather than letting it take over everything. The sample game (*Kuvars*) was generated entirely by AI because it was not treated as a primary focus, and everything was genuinely tested in practice.
