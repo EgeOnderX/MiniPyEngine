@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.exe
+*.zip
+*.mp4
+*.dll
+node_modules/
+save.json
